@@ -11,7 +11,7 @@ API_HASH = os.getenv('API_HASH')
 TARGET_CHANNEL = os.getenv('TARGET_CHANNEL')
 SOURCE_CHANNELS = os.getenv('SOURCE_CHANNELS').split(',')
 
-client = TelegramClient('session_folder/test_session', API_ID, API_HASH)
+client = TelegramClient('sessions/', API_ID, API_HASH)
 
 @client.on(events.Album(chats = SOURCE_CHANNELS))
 async def hendler_album(event):

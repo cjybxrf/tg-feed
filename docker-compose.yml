@@ -1,14 +1,11 @@
 services:
-  tg-feed:
+  tg-fd:
     build: .
-    container_name: tg-feed-con
+    container_name: tg-fd-con
     stdin_open: true
     tty: true
     restart: unless-stopped
     env_file:
       - .env
     volumes:
-      - session_folder:/app/session_folder
-
-volumes:
-  session_folder:
+      - ./sessions:/app/sessions
