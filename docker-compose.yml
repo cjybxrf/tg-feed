@@ -7,5 +7,6 @@ services:
     restart: unless-stopped
     env_file:
       - .env
+    user: "${current_uid}:${current_gid}"
     volumes:
       - ./sessions:/app/sessions
