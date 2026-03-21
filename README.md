@@ -17,7 +17,7 @@
     <strong>Примечание:</strong> получить свои <code>API_ID</code> и <code>API_HASH</code> вы можете по ссылке <a href='https://my.telegram.org/'>https://my.telegram.org/</a>
 </p>
 <ol>
-    <li>Скачайте этот репозиторий удобным вам способом. Например, если у вас установлен git, можете вставить в консоль: <br><code>git clone https://github.com/cjybxrf/tg-feed.git</code></li>
+    <li>Скачайте этот репозиторий удобным вам способом. Например, если у вас установлен git, можете вставить в консоль: <code>git clone https://github.com/cjybxrf/tg-feed.git</code></li>
     <li>Переименуйте файл <code>.env.example</code> в <code>.env</code></li>
     <li>Подставьте туда свои:
         <ul>
