@@ -10,6 +10,7 @@
     <li>Язык: Python 3.13.12</li>
     <li>Telegram user-bot: Telethon</li>
     <li>Для API_ID и API_HASH: dotenv</li>
+    <li>Деплой: Docker</li>
 </ul>
 
 <h2>Установка</h2>
